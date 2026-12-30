@@ -1,26 +1,12 @@
-# RC5-Encryption-Decryption-Implementation-in-AVR-Assembly-v1.1
+![RC5 on AVR · AVR Assembly · ATmega328P · Proteus](.github/cover.png)
 
-# 🔐 RC5 Encryption & Decryption on ATmega328P (AVR Assembly)
+# RC5 on the ATmega328P
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-ATmega328P-green.svg)
-![Language](https://img.shields.io/badge/Language-AVR_Assembly-red.svg)
+An AVR assembly coursework project that displays an encryption and decryption round trip on a 16×2 LCD. The included recording lets you see the result without setting up a simulator.
 
-This project demonstrates a complete implementation of the **RC5 symmetric key encryption algorithm** in **AVR Assembly**, running on the **ATmega328P** microcontroller. The results are displayed in real time using a 16x2 LCD, and the system is fully testable via Proteus simulation.
+**[Watch the demo](RC5.mp4) · [Read the assembly](main.asm) · [Proteus simulation](Simulation.pdsprj) · [Compiled firmware](Output.hex)**
 
-[▶️ Watch the Project Demo on YouTube](https://www.youtube.com/@0xkimson)
-
----
-
-## 📦 Overview
-
-- ✅ Full RC5 block cipher: Encryption & decryption
-- 🧠 Optimized for embedded devices with limited memory (2KB SRAM)
-- 📺 LCD-based result visualization
-- ⚙️ Assembly-level key expansion, S-table generation, and bitwise operations
-- 🧪 Tested using Proteus simulation
-
----
+This implementation is for classroom study only.
 
 ## 📋 Technical Summary
 
@@ -152,20 +138,11 @@ The included `.pdsprj` simulation file demonstrates the full system:
 
 ---
 
-## 📬 Contact
+## License
 
-📥 **For full source code and advanced details:**
-
-- Telegram: [@Kz_u4](https://t.me/Kz_u4)  
-- YouTube: [@0xkimson](https://www.youtube.com/@0xkimson)
+[MIT](LICENSE) · [More demonstrations](https://www.youtube.com/@0xkimson)
 
 ---
 
-## 📄 License
-
-Licensed under the [MIT License](LICENSE).
-
----
-
-> ⚡ This project showcases what’s possible when cryptography, embedded systems, and low-level assembly meet. Feel free to star the repo and share!
+[More projects by Kareem Elghetany](https://github.com/Kareem123mm)
 
